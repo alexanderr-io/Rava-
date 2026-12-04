@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>All Posts</title>
+
+</head>
+
+<body>
+    {% for post in posts %}
+    <h2>{{ post.name }}</h2>
+    <p> Framework:{{ post.framework }}</p>
+    <p> Ambition:{{ post.ambitions }}</p>
+    <p> Years of Experience:{{ post["years of exp"] }}</p>
+    <p> Comment:{{ post.comment}}</p>
+    {% endfor %}
+    <a href="/">Back To Homepage</a>
+</body>
+
+</html>
