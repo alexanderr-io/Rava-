@@ -1,14 +1,34 @@
-<!DOCTY PE html>
-    <html>
+<!DOCTYPE html>
+<html lang="en">
 
-    <head>
-        <title>Rava</title>
-    </head>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <body>
-        <h1>Welcome To Rava</h1>
-        <p>This is my FastAPI Project</p>
-        <a href="/posts">View Posts</a>
-    </body>
+    <title>Rava | Home</title>
 
-    </html>
+    <link rel="stylesheet" href="{{ url_for('static', path='/css/home.css') }}">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Welcome To <span>Rava</span></h1>
+
+        <p>
+            This is my FastAPI project.
+            Explore posts, discover ideas and see what's happening.
+        </p>
+
+        <a href="/posts" class="btn">Explore Posts →</a>
+
+        <footer>
+            &copy; 2026 Rava. Built with FastAPI.
+        </footer>
+
+    </div>
+
+</body>
+
+</html>

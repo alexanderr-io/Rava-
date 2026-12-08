@@ -1,20 +1,52 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 
 <head>
-    <title>All Posts</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
+    <title>{{ post.name }} - Rava</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', path='/css/posts.css') }}">
 </head>
 
 <body>
-    {% for post in posts %}
-    <h2>{{ post.name }}</h2>
-    <p> Framework:{{ post.framework }}</p>
-    <p> Ambition:{{ post.ambitions }}</p>
-    <p> Years of Experience:{{ post["years of exp"] }}</p>
-    <p> Comment:{{ post.comment}}</p>
-    {% endfor %}
-    <a href="/">Back To Homepage</a>
+
+    <div class="container">
+
+        <header class="header">
+            <h1>Rava Blog</h1>
+            <p>Ideas, experiences and stories worth sharing.</p>
+        </header>
+
+        <main class="post-card">
+
+            <h2>{{ post.name }}</h2>
+
+            <div class="post-info">
+
+                <p><strong>Framework:</strong> {{ post.framework }}</p>
+
+                <p><strong>Ambition:</strong> {{ post.ambitions }}</p>
+
+                <p><strong>Years of Experience:</strong> {{ post["years of exp"] }}</p>
+
+            </div>
+
+            <div class="comment">
+                <p>{{ post.comment }}</p>
+            </div>
+
+            <a href="/posts" class="back-btn">← Back to Posts</a>
+
+        </main>
+
+        <footer>
+            &copy; 2026 Rava. All rights reserved.
+        </footer>
+
+    </div>
+
 </body>
 
 </html>
